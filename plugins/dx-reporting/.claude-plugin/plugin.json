@@ -4,7 +4,9 @@
   "version": "0.1.0",
   "license": "MIT",
   "skills": "./skills/",
-  "agents": "./agents/",
+  "agents": [
+    "./agents/devexpress-report-designer-expert.agent.md"
+  ],
   "keywords": [
     "devexpress",
     "reporting",
